@@ -82,17 +82,17 @@
     }
   ],
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1163.0",
-    "@raycast/api": "2.11.1",
+    "@aws-sdk/client-s3": "3.1197.0",
+    "@raycast/api": "2.18.1",
     "@raycast/utils": "2.3.3"
   },
   "devDependencies": {
     "@raycast/eslint-config": "2.2.0",
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
-    "eslint": "10.14.0",
-    "typescript": "5.9.3",
-    "vitest": "5.1.0"
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "eslint": "10.17.0",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
   },
   "scripts": {
     "build": "ray build",
